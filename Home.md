@@ -23,6 +23,8 @@ Otra estructura de datos utilizada durante la realización de este proyecto es u
 5. **Descripción detallada de los algoritmos desarrollados**
 
 Entre los algoritmos desarrollados se implementó el uso de Sockets con el fin de transferir información entre las aplicaciones de los jugadores que los ejecuten, estas permiten a los jugadores transferir datos entre ellos, estos funcionan mediante un ServerSocket que posee cada usuario y un método para enviar sockets, la información que estos contienen debe ser serializada, por lo que para esto fue necesario utilizar la api de Jackson para serializar la información correctamente.
-++
+
 
 6. **Lecciones aprendidas**
+
+En este proyecto se aprendió a trabajar utilizando serialización por medio de Json usando la librería Jackson y su importancia a la hora de enviar información en Internet, además se obtuvo una mejor comprensión del funcionamiento de las listas enlazadas a la hora de realizar el historial, el deck y la mano de cartas del jugador.
